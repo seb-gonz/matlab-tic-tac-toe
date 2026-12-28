@@ -11,7 +11,7 @@ A two-player tic-tac-toe game for MATLAB, with animated pixel-art pieces and its
 1. Download or clone this repository.
 2. Open the folder in MATLAB and run `TTT_GonzalesShrivastava.m`.
 
-No toolboxes are needed. The game finds its images and music relative to its own folder, so it runs from wherever you put it. Turn your sound on.
+No toolboxes are needed. The game finds its images and music relative to its own folder, so it runs from wherever you put it. Turn your sound on to hear the music.
 
 ## Playing
 
